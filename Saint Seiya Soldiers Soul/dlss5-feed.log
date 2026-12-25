@@ -1,0 +1,55 @@
+12:26:05.447  dlss5-feed32 1.19.0 commit 3c09eab (built Oct 11 2026 07:49:34) attached.
+12:26:05.447    host game: D:\Jogos\Saint Seiya Soldiers Soul\SSSS.exe
+12:26:05.453  [feed32] config: enabled=1 mode=2 hdr=-1 depth_inverted=-1 flags=-1 reset_every=0 log_frames=3 host_window=0 host_gpu_priority=0 work_resolution=85% work_upscale=1 work_sharpness=0.30 async_home=0 mv_scale=1.000,1.000 cast_key=0 cast_mods=0 cast_scale=100 cast_mode=0 cast_anchor=1 host_creates=0 wine_fence_import=0 settle_evals=0 hold=0.00/0.040
+12:26:05.454  [feed32] Deep Fried Chicken: not present in host64\
+12:26:05.455  [feed32] OptiScaler: not present in host64\
+12:26:05.456  [feed32] registered with ReShade at 727D0000 (D:\Jogos\Saint Seiya Soldiers Soul\DXGI.DLL)
+12:26:07.241  [feed32] effect runtime 0BC56320 initialised (device 06EFF9A4, window class 'GameModel'; 1 runtime in this process)
+12:26:07.244  [feed32] host DLSS 5 settings loaded into the overlay page: NeuralUplift=1(default) NREnableUpscaling=0(default) NRPreset=0(default) NRStyle=0(default) NRIntensity=1(default) NRGlobalTone=1(default) NRLocalTone=1(default) NRLocalStructure=1(default) NRSkinStructure=-1(default) NRAutoMask=1(default) NRUICorrection=1(default) NRDiffuseWhiteNits=203(default) NRPaperWhiteScale=1(default) NRTransferStrength=1(default) NRColorStrength=1(default) NRDepthMode=0(default) NRMVecScaleX=1(default) NRMVecScaleY=1(default)
+12:26:07.244  [feed32] effects: technique MISSING, DLSS5_MV MISSING, DLSS5_Depth MISSING, DLSS5_MV_PROVIDER=3 (LumeniteFX Kernel) -> none (not installed), depth reversed=1
+12:26:15.911  [feed32] effects: technique found, DLSS5_MV found, DLSS5_Depth found, DLSS5_MV_PROVIDER=3 (LumeniteFX Kernel) -> Lumenite_Kernel (enabled), depth reversed=1
+12:26:15.912  [feed32] depth source: Generic Depth gives the shader a 1920x1080 buffer, 1 sample(s), at the 1920x1080 back buffer -- the right size
+12:26:15.913  [feed32] first frame fed from thread 2780
+12:26:15.914  [feed32] D3D11 multithread protection enabled (the game had it on)
+12:26:15.914  [feed32] starting the 64-bit host in the background (the game keeps rendering)
+12:26:15.917  [feed32] starting the host without a window (the game's swapchain is exclusive fullscreen): the in-game panel is unavailable this session -- switch the game to borderless/windowed to get it back (#109). If it already IS a borderless window behind a wrapper such as dgVoodoo, which reports fullscreen regardless, set host_window=3 in dlss5-feed.cfg (#118)
+12:26:15.929  [feed32] host spawned (pid 17824): "D:\Jogos\Saint Seiya Soldiers Soul\host64\dlss5-feed-host64.exe" 17000 --hide
+12:26:23.072  [feed32] host connected in 7156 ms (protocol v11, D3D11 client)
+12:26:23.074  [feed32] building: 1632x918 work resolution (85%) -> 1920x1080 backbuffer fmt=28 (depth reversed=1, mode=2) -- handed to the host, the game keeps rendering
+12:26:24.028  [feed32] the host answered the build in 953 ms
+12:26:24.166  [feed32] fsr1 shaders: ok (EASU + RCAS expand-back available)
+12:26:24.166  [feed32] work-resolution source: 1920x1080 staging copy -> 1632x918
+12:26:24.168  [feed32] shared set ready: 1632x918 (85% of 1920x1080) color fmt=28 output fmt=28 (host ngx 0x00000001, DLSS)
+12:26:24.173  [feed32] frame 1 delivered (1632x918, reset=1)
+12:26:24.208  [feed32] frame 2 delivered (1632x918, reset=0)
+12:26:24.222  [feed32] frame 3 delivered (1632x918, reset=0)
+12:26:29.263  [feed32] 600 frames: feed CPU 0.50 ms/frame | frame interval 22.25 ms (44.9 fps) | feed is 2% of the frame | pipe write 0.01 ms mean, 0.04 ms worst
+12:26:40.175  [feed32] 600 frames: feed CPU 0.54 ms/frame | frame interval 18.19 ms (55.0 fps) | feed is 3% of the frame | pipe write 0.03 ms mean, 0.36 ms worst
+12:26:50.436  [feed32] 600 frames: feed CPU 0.51 ms/frame | frame interval 17.10 ms (58.5 fps) | feed is 3% of the frame | pipe write 0.03 ms mean, 0.12 ms worst
+12:26:57.961  [feed32] frame 1800 delivered (1632x918, reset=0)
+12:27:00.675  [feed32] 600 frames: feed CPU 0.52 ms/frame | frame interval 17.06 ms (58.6 fps) | feed is 3% of the frame | pipe write 0.03 ms mean, 0.07 ms worst
+12:27:10.678  [feed32] 600 frames: feed CPU 0.52 ms/frame | frame interval 16.67 ms (60.0 fps) | feed is 3% of the frame | pipe write 0.03 ms mean, 0.09 ms worst
+12:27:20.686  [feed32] 600 frames: feed CPU 0.49 ms/frame | frame interval 16.68 ms (59.9 fps) | feed is 3% of the frame | pipe write 0.03 ms mean, 0.16 ms worst
+12:27:28.293  [feed32] frame 3600 delivered (1632x918, reset=0)
+12:27:31.024  [feed32] 600 frames: feed CPU 0.48 ms/frame | frame interval 17.23 ms (58.0 fps) | feed is 3% of the frame | pipe write 0.03 ms mean, 0.24 ms worst
+12:27:41.047  [feed32] 600 frames: feed CPU 0.51 ms/frame | frame interval 16.70 ms (59.9 fps) | feed is 3% of the frame | pipe write 0.03 ms mean, 0.06 ms worst
+12:27:41.769  [feed32] effects: technique MISSING, DLSS5_MV MISSING, DLSS5_Depth MISSING, DLSS5_MV_PROVIDER=3 (LumeniteFX Kernel) -> none (not installed), depth reversed=1
+12:27:45.264  [feed32] effects: technique found, DLSS5_MV found, DLSS5_Depth found, DLSS5_MV_PROVIDER=3 (LumeniteFX Kernel) -> Lumenite_Kernel (enabled), depth reversed=1
+12:27:54.539  [feed32] 600 frames: feed CPU 0.52 ms/frame | frame interval 22.49 ms (44.5 fps) | feed is 2% of the frame | pipe write 0.03 ms mean, 0.08 ms worst
+12:28:02.460  [feed32] frame 5400 delivered (1632x918, reset=0)
+12:28:04.969  [feed32] 600 frames: feed CPU 0.64 ms/frame | frame interval 17.38 ms (57.5 fps) | feed is 4% of the frame | pipe write 0.03 ms mean, 0.07 ms worst
+12:28:07.756  [feed32] effects: technique MISSING, DLSS5_MV MISSING, DLSS5_Depth MISSING, DLSS5_MV_PROVIDER=3 (LumeniteFX Kernel) -> none (not installed), depth reversed=1
+12:28:17.055  [feed32] effects: technique found, DLSS5_MV found, DLSS5_Depth found, DLSS5_MV_PROVIDER=3 (LumeniteFX Kernel) -> Lumenite_Kernel (DISABLED), depth reversed=1
+12:28:17.056  motion-vector provider Lumenite_Kernel is installed but DISABLED: enable it above DLSS 5 Feed.
+12:28:24.273  [feed32] 600 frames: feed CPU 0.43 ms/frame | frame interval 32.17 ms (31.1 fps) | feed is 1% of the frame | pipe write 0.03 ms mean, 0.17 ms worst
+12:28:32.180  [feed32] effects: technique MISSING, DLSS5_MV MISSING, DLSS5_Depth MISSING, DLSS5_MV_PROVIDER=3 (LumeniteFX Kernel) -> none (not installed), depth reversed=1
+12:28:37.391  [feed32] effects: technique found, DLSS5_MV found, DLSS5_Depth found, DLSS5_MV_PROVIDER=3 (LumeniteFX Kernel) -> Lumenite_Kernel (DISABLED), depth reversed=1
+12:28:37.391  motion-vector provider Lumenite_Kernel is installed but DISABLED: enable it above DLSS 5 Feed.
+12:28:40.357  [feed32] 600 frames: feed CPU 0.43 ms/frame | frame interval 26.81 ms (37.3 fps) | feed is 2% of the frame | pipe write 0.03 ms mean, 0.18 ms worst
+12:28:53.614  [feed32] effects: technique found, DLSS5_MV found, DLSS5_Depth found, DLSS5_MV_PROVIDER=3 (LumeniteFX Kernel) -> Lumenite_Kernel (enabled), depth reversed=1
+12:29:06.676  [feed32] frame 7200 delivered (1632x918, reset=0)
+12:29:09.181  [feed32] 600 frames: feed CPU 0.38 ms/frame | frame interval 48.04 ms (20.8 fps) | feed is 1% of the frame | pipe write 0.03 ms mean, 0.07 ms worst
+12:29:17.033  [feed32] effect runtime 0BC56320 destroyed -- it was the bound one (0 runtimes left)
+12:29:17.034  [feed32] runtime generation advanced to 2; asynchronous results from the destroyed runtime will be discarded
+12:29:17.124  [feed32] game device destroyed; shutting down
+12:29:21.143  shut down cleanly.

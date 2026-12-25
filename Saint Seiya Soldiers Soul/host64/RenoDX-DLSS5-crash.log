@@ -1,0 +1,2 @@
+[session] v10.8.0 pid=17824 ends=logged exe=dlss5-feed-host64.exe
+[first-chance] v10.8.0 pid=17824 tid=17828 up_ms=9531 code=0xE06D7363 (c++-throw) type=std::runtime_error what="CubinBackendNGX::get_kernel 'cc_tinlayout_fused_pre_block_swin_1h_32_1_ds_fp8' failed (NvAPI_Status=-232)" addr=0x7ffba593055c at=KERNELBASE.dll+0x6055c addon-module=no inside=nr-create tid=17828 marks=attach:begin,ngx:hooks-installed,device:first-seen,present:armed,nr:runtime-loaded

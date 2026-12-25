@@ -1,0 +1,33 @@
+[2026-10-29 12:26:22] [tid:17828][util::setLogFilename:284] Logging to requested file (D:\Jogos\Saint Seiya Soldiers Soul\host64\//nvngx_dlss_310_9_16.log) enabled successfully
+[2026-10-29 12:26:22] [tid:17828][NGXInitLog:208] App logging hooks successfully initialized
+[2026-10-29 12:26:22] [tid:17828][NGXInitLog:214] Build v310.9.16 CL 38955375
+[2026-10-29 12:26:22] [tid:17828][NGXInitLog:216] Built with APP_NAME = default
+[2026-10-29 12:26:22] [tid:17828][NGXInitLog:226] Loaded from path "D:\Jogos\Saint Seiya Soldiers Soul\host64/nvngx_dlss.dll" by dlss5-feed-host64.exe
+[2026-10-29 12:26:22] [tid:17828][NGXCubinD3D12::Init:135] Enabling texmode_raw
+[2026-10-29 12:26:22] [tid:17828][NGXCubinD3D12::Init:147] Enabling CuModule kernel path (load fatbin once, resolve entry points)
+[2026-10-29 12:26:22] [tid:17828][NGXCubinKernelMap::InitCubins:42] Loading NGXCubin kernels
+[2026-10-29 12:26:22] [tid:17828][NGXCubinGeneric::SetGPUArch:413] SetGPUArch:: Gpu count = 1, luid: 0xbee0
+[2026-10-29 12:26:22] [tid:17828][NGXCubinGeneric::SetGPUArch:473] m_gpuArch = 0x170
+[2026-10-29 12:26:22] [tid:17828][NGXCubinGeneric::genericPostInit:164] Fast UAV clear: supported
+[2026-10-29 12:26:22] [tid:17828][DLSSCubinKernelMap::InitCubins:303] Setting DLAA Cubins
+[2026-10-29 12:26:22] [tid:17828][DLSSCubinKernelMap::InitCubins:303] Setting DLSS Debug Cubins
+[2026-10-29 12:26:22] [tid:17828][DLSSCubinKernelMap::InitCubins:303] Setting DLTSS Engine Cubins
+[2026-10-29 12:26:22] [tid:17828][DLSSCubinKernelMap::InitCubins:303] Setting DLTSS NW Cubins
+[2026-10-29 12:26:22] [tid:17828][DLSSCubinKernelMap::InitCubins:303] Setting DLTSS NW E5M3_SKIP Cubins
+[2026-10-29 12:26:22] [tid:17828][DLSSCubinKernelMap::InitCubins:303] Setting DLTSS NW Cubins
+[2026-10-29 12:26:22] [tid:17828][DldnCubinKernelMap::InitCubins:138] Setting DLDN Engine Pre / Post Cubins
+[2026-10-29 12:26:23] [tid:17828][NgxRayReconstruction::FillCreationParams::<lambda_5bd36971463f469fd81574f74f368df1>::operator ():1733] Info: (DLAA) Using Default Overriden Preset Preset_D
+[2026-10-29 12:26:23] [tid:17828][NgxRayReconstruction::FillCreationParams::<lambda_5bd36971463f469fd81574f74f368df1>::operator ():1733] Info: (Quality) Using Default Overriden Preset Preset_D
+[2026-10-29 12:26:23] [tid:17828][NgxRayReconstruction::FillCreationParams::<lambda_5bd36971463f469fd81574f74f368df1>::operator ():1733] Info: (Balanced) Using Default Overriden Preset Preset_D
+[2026-10-29 12:26:23] [tid:17828][NgxRayReconstruction::FillCreationParams::<lambda_5bd36971463f469fd81574f74f368df1>::operator ():1733] Info: (Perf) Using Default Overriden Preset Preset_D
+[2026-10-29 12:26:23] [tid:17828][NgxRayReconstruction::FillCreationParams::<lambda_5bd36971463f469fd81574f74f368df1>::operator ():1733] Info: (UltraPerf) Using Default Overriden Preset Preset_D
+[2026-10-29 12:26:23] [tid:17828][NgxRayReconstruction::FillCreationParams::<lambda_5bd36971463f469fd81574f74f368df1>::operator ():1733] Info: (UltraQuality) Using Default Overriden Preset Preset_D
+[2026-10-29 12:26:23] [tid:17828][NgxDltss::FillCreationParams::<lambda_cef418e50ae0bb979313c68b3f92b7fd>::operator ():2753] Info: (DLAA) App hint Preset Unspecified or Overridden, using title default Preset K
+[2026-10-29 12:26:23] [tid:17828][NgxDltss::FillCreationParams::<lambda_cef418e50ae0bb979313c68b3f92b7fd>::operator ():2753] Info: (Quality) App hint Preset Unspecified or Overridden, using title default Preset K
+[2026-10-29 12:26:23] [tid:17828][NgxDltss::FillCreationParams::<lambda_cef418e50ae0bb979313c68b3f92b7fd>::operator ():2753] Info: (Balanced) App hint Preset Unspecified or Overridden, using title default Preset K
+[2026-10-29 12:26:23] [tid:17828][NgxDltss::FillCreationParams::<lambda_cef418e50ae0bb979313c68b3f92b7fd>::operator ():2753] Info: (Perf) App hint Preset Unspecified or Overridden, using title default Preset M
+[2026-10-29 12:26:23] [tid:17828][NgxDltss::FillCreationParams::<lambda_cef418e50ae0bb979313c68b3f92b7fd>::operator ():2753] Info: (UltraPerf) App hint Preset Unspecified or Overridden, using title default Preset L
+[2026-10-29 12:26:23] [tid:17828][NgxDltss::FillCreationParams::<lambda_cef418e50ae0bb979313c68b3f92b7fd>::operator ():2753] Info: (UltraQuality) App hint Preset Unspecified or Overridden, using title default Preset K
+[2026-10-29 12:26:23] [tid:17828][PaddedWindowNetwork::CreatePaddedWindowNetwork:399] Container0Tensor: 8 MiB allocated
+[2026-10-29 12:26:23] [tid:17828][PaddedWindowNetwork::CreatePaddedWindowNetwork:403] Container1Tensor: 9 MiB aliased
+[2026-10-29 12:26:23] [tid:17828][PaddedWindowNetwork::CreatePaddedWindowNetwork:407] Container2Tensor: 6 MiB aliased
